@@ -22,5 +22,11 @@
     "name": "Daisy",
     "quantity": 20,
     "price": 1.25
+  },
+  {
+    "id": 5,
+    "name": "Blue lily",
+    "quantity": 100,
+    "price": 100
   }
 ]

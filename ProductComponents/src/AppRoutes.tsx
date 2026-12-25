@@ -17,9 +17,9 @@ function AppRoutes() {
       <Route path="/register" element={<Register />} />
       <Route path="/counter" element={<Counter />} />
       <Route path="/products" element={<ProductList/>}/>
-      <Route path="/insert-product" element={<ProductInsert />} />
-      <Route path="/update-product" element={<ProductUpdate/>}/>
-      <Route path="/delete-product" element={<ProductDelete/>}/>   
+        <Route path="/insert-product" element={<ProductInsert />} />
+        <Route path="/update-product" element={<ProductUpdate/>}/>
+        <Route path="/delete-product" element={<ProductDelete/>}/>   
     </Routes>
   );
 }

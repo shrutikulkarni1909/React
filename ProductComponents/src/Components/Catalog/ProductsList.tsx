@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from 'react';
 import ProductsService from "../../Services/ProductService";
+import { Link } from 'react-router-dom';
 
 //Directly calling rest api from component
 
@@ -46,9 +47,12 @@ function ProductList() {
     <>
     <div>
         <br />
+        <Link to="/insert-product">Insert Product</Link>{' | '} <Link to="/update-product">Update Product</Link>{' | '} <Link to="/delete-product">Delete Product</Link>
+        <br /><br />     
         <h2>App Products from REST API</h2>
          <p> count= {products.length}</p>
         {products.map(product => (<p>{product.name}</p>))}
+
     </div>
     </>
   )
